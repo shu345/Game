@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <p class="eyebrow">First to 3 wins</p>
+      <h1>Rock Paper Scissors</h1>
+    </header>
+
+    <section class="scoreboard" aria-label="Score">
+      <div class="score">
+        <span>You</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <div class="score-divider">:</div>
+      <div class="score">
+        <span>Computer</span>
+        <strong id="computer-score">0</strong>
+      </div>
+    </section>
+
+    <section class="arena" aria-live="polite">
+      <div class="choice-display">
+        <span>You chose</span>
+        <div id="player-choice" class="choice-icon">?</div>
+      </div>
+      <div id="result" class="result">Choose your move</div>
+      <div class="choice-display">
+        <span>Computer chose</span>
+        <div id="computer-choice" class="choice-icon">?</div>
+      </div>
+    </section>
+
+    <section class="moves" aria-label="Choose a move">
+      <button class="move" data-choice="rock" aria-label="Choose rock">
+        <span class="move-icon">✊</span>
+        <span>Rock</span>
+      </button>
+      <button class="move" data-choice="paper" aria-label="Choose paper">
+        <span class="move-icon">✋</span>
+        <span>Paper</span>
+      </button>
+      <button class="move" data-choice="scissors" aria-label="Choose scissors">
+        <span class="move-icon">✌️</span>
+        <span>Scissors</span>
+      </button>
+    </section>
+
+    <button id="reset" class="reset" type="button">Reset game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
